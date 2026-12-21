@@ -1,0 +1,59 @@
+name: Trax – Bug report
+description: Something in Trax isn't working the way it should
+title: "[Trax Bug] "
+labels: ["bug", "app:trax", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The more detail you give, the faster it gets fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem in a sentence or two.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      description: What did you click or type, in order?
+      placeholder: |
+        1. Opened the order screen
+        2. Clicked Save
+        3. Got an error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: dropdown
+    id: impact
+    attributes:
+      label: How much does this affect you?
+      options:
+        - Blocks my work
+        - Annoying, but I can work around it
+        - Minor / cosmetic
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where were you using it?
+      options:
+        - Desktop / laptop browser
+        - Phone
+        - Tablet
+  - type: input
+    id: version
+    attributes:
+      label: App version (if shown)
+      placeholder: e.g. 1.3.0
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop images here. Please hide passwords or sensitive customer info.
