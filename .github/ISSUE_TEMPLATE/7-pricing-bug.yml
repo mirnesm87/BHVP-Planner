@@ -7,6 +7,14 @@ body:
     attributes:
       value: |
         Thanks for reporting! The more detail you give, the faster it gets fixed.
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      description: So we know who to follow up with.
+      placeholder: e.g. Jane Smith
+    validations:
+      required: true
   - type: textarea
     id: what
     attributes:

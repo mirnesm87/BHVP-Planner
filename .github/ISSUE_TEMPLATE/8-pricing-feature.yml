@@ -3,6 +3,14 @@ description: Ask for something new or a change in Pricing
 title: "[Pricing Request] "
 labels: ["feature", "app:pricing", "needs-triage"]
 body:
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      description: So we know who to follow up with.
+      placeholder: e.g. Jane Smith
+    validations:
+      required: true
   - type: textarea
     id: need
     attributes:
